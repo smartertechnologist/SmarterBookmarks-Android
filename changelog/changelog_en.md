@@ -1,5 +1,24 @@
 # Changelog
 
+### Version 1.6.11
+
+#### Backups
+
+- Pro users can save scheduled and on-demand backups to a device folder, Google Drive, and Dropbox.
+- **View Backups** lists copies from all three locations together, with a location icon on each row and filters for each location.
+- **Keep Last N Backups** lets you choose how many copies to keep and where the limit applies. Older Drive copies go to Trash.
+- Reopening the app keeps the scheduled backup time.
+
+#### Bookmarks and browser
+
+- Use **Cite page** in the browser to preview and copy an APA-style in-text citation or full web reference. Author and publication date fill in when the page provides them. From a bookmark, you can also save a reference as a note.
+- Share or copy the current page directly from the browser menu. Browser home puts pinned bookmarks first, followed by the ones you open most.
+- Close all open Bubbles from the Bubble menu.
+
+#### Fixes
+
+- Separate web highlights stay separate when a page changes. Undo single and bulk highlight deletions.
+
 ### Version 1.6.10 – November 19, 2026
 
 #### Cloud Sync

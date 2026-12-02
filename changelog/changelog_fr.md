@@ -1,5 +1,24 @@
 # Journal des modifications
 
+### Version 1.6.11
+
+#### Sauvegardes
+
+- Avec Pro, enregistrez les sauvegardes planifiées ou lancées à la demande sur l’appareil, dans Google Drive et dans Dropbox.
+- La liste des sauvegardes réunit les copies des trois emplacements, avec une icône et un filtre pour chacun.
+- Choisissez le nombre de sauvegardes à conserver et les emplacements auxquels la limite s’applique. Les anciennes copies Drive sont placées dans la corbeille.
+- La date et l’heure de la prochaine sauvegarde sont conservées lorsque vous rouvrez l’application.
+
+#### Signets et navigateur
+
+- Utilisez **Citer la page** dans le navigateur pour prévisualiser et copier une citation dans le texte ou une référence Web complète de style APA. Le nom de l’auteur et la date sont remplis lorsque la page les fournit. Depuis un signet, vous pouvez aussi enregistrer la référence dans une note.
+- Partagez ou copiez la page ouverte directement depuis le menu du navigateur. L’accueil du navigateur affiche d’abord les signets épinglés, puis les plus consultés.
+- Fermez toutes les bulles ouvertes depuis le menu des bulles.
+
+#### Corrections
+
+- Les passages surlignés restent distincts lorsque la page change. Vous pouvez annuler la suppression d’un ou de plusieurs surlignages.
+
 ### Version 1.6.10 – 19 novembre 2026
 
 #### Synchronisation cloud
