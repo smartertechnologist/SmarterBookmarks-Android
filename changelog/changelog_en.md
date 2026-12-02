@@ -1,6 +1,6 @@
 # Changelog
 
-### Version 1.6.11
+### Version 1.6.11 – December 2, 2026
 
 #### Backups
 
@@ -18,6 +18,8 @@
 #### Fixes
 
 - Separate web highlights stay separate when a page changes. Undo single and bulk highlight deletions.
+- Fixed a crash that could occur when closing the Pro screen while plans were loading.
+- Fixed freezes when opening or editing Markdown notes. Pressing Enter after a bold line now starts a clean line.
 
 ### Version 1.6.10 – November 19, 2026
 

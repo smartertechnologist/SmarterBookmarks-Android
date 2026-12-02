@@ -1,6 +1,6 @@
 # Journal des modifications
 
-### Version 1.6.11
+### Version 1.6.11 – 2 décembre 2026
 
 #### Sauvegardes
 
@@ -18,6 +18,8 @@
 #### Corrections
 
 - Les passages surlignés restent distincts lorsque la page change. Vous pouvez annuler la suppression d’un ou de plusieurs surlignages.
+- Correction d’un plantage qui pouvait survenir en fermant l’écran Pro pendant le chargement des offres.
+- Correction de blocages à l’ouverture ou à la modification de notes Markdown. La touche Entrée après une ligne en gras crée désormais une ligne vide.
 
 ### Version 1.6.10 – 19 novembre 2026
 
