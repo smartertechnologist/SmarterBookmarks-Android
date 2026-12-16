@@ -30,6 +30,7 @@ The bottom overflow opens the Browser toolbox. Its choices change with the curre
 | **Add note to bookmark / View notes** | Keep a note attached to that saved bookmark. Follow the [recipe note example](READING.md#add-a-note-to-the-recipe). |
 | **Update dynamic bookmark** | For a [dynamic bookmark](DYNAMIC.md), store the current page location using its URL-matching rules. Following a link does not itself update the saved URL. |
 | **Current URL** | Save, share, or copy the page you are viewing now. It can differ from the saved bookmark after following links. |
+| **Cite page** | Preview and copy an APA-style citation for the loaded page. See [Cite a page](#cite-a-page). |
 | **History / Incognito / Standard mode** | Open regular visit history or open Browser home in the selected mode. See [history](#find-and-remove-browser-history) and [incognito](#use-incognito-with-its-limits). |
 | **New tab / Tabs** | Start another page or switch pages when tabbed browsing is enabled. See [tabs](#open-and-manage-tabs). |
 | **Reader mode / Normal mode** | Extract the current page into a simpler reading layout, then return to the original page. Extraction may fail or omit website content. |
@@ -54,6 +55,16 @@ Open the curry, follow a website link, then use **Current URL** if you want the 
 4. For the clipboard, choose **Copy URL**, **Copy title**, or **Copy URL and title**.
 
 Current URL actions are absent on a blank/start page. Saved bookmark actions continue to refer to the bookmark you originally opened. Long-pressed page links and History also offer **Share URL** and **Copy URL** for their own addresses.
+
+## Cite a page
+
+Open the toolbox on a loaded web page and choose **Cite page**. The sheet is titled **Web citation (APA)**. It fills **Page title**, and **Author**, **Publication date**, and **Website name** when the page provides them. You can edit any of those fields, and the previews update as you type. **Copy in-text citation** and **Copy full reference** put the current preview on the clipboard.
+
+On a saved web bookmark, open the bookmark menu and choose **Notes → Citation**. The same sheet then includes **Save citation details**, which stores the title, author, date, and site on that bookmark, and **Save as note**, which attaches the full reference as a note. **Cite page** in the browser offers those two actions when the page is already saved. An incognito page can be previewed and copied. Saving details or a note stays with a saved bookmark.
+
+Turn on **Settings → Advanced → Drag links and citations** to show the drag handle. Hold the handle and drag the full reference into another app. A tap on the handle explains the gesture.
+
+**Cite page** is absent on a blank start page, while the page is still loading, and after a failed load. A bookmark citation needs an `http` or `https` address.
 
 ## Open and manage tabs
 

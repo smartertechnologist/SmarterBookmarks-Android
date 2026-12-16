@@ -12,6 +12,10 @@
 #### Bookmarks and browser
 
 - Use **Cite page** in the browser to preview and copy an APA-style in-text citation or full web reference. Author and publication date fill in when the page provides them. From a bookmark, you can also save a reference as a note.
+- **Save citation details** stores the title, author, date, and site on a saved bookmark. With **Drag links and citations** on, hold the handle on a citation to drag the full reference into another app.
+- **Collections → Tools → Review duplicate collections** merges regular collections in the open folder that share a name, including names that differ only by a number. You choose which copy to keep. Its bookmarks and matching subfolders stay with that copy.
+- **Keep original URL for these sites**, under **Settings → Bookmarks → Behavior**, keeps the address you saved for those domains while **Save resolved URLs** is on.
+- **Settings → About** also lists **Smarter Budget** and **Smarter Agent**.
 - Share or copy the current page directly from the browser menu. Browser home puts pinned bookmarks first, followed by the ones you open most.
 - Close all open Bubbles from the Bubble menu.
 

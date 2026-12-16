@@ -12,6 +12,10 @@
 #### Signets et navigateur
 
 - Utilisez **Citer la page** dans le navigateur pour prévisualiser et copier une citation dans le texte ou une référence Web complète de style APA. Le nom de l’auteur et la date sont remplis lorsque la page les fournit. Depuis un signet, vous pouvez aussi enregistrer la référence dans une note.
+- **Enregistrer les détails de la citation** conserve le titre, l’auteur, la date et le site sur un signet enregistré. Avec **Glisser les liens et citations**, maintenez la poignée d’une citation pour faire glisser la référence complète vers une autre application.
+- Dans **Collections → Outils**, **Review duplicate collections** fusionne les collections ordinaires du dossier ouvert qui portent le même nom, y compris celles dont le nom ne diffère que par un numéro. Vous choisissez la copie à conserver. Ses signets et ses sous-dossiers correspondants restent avec cette copie.
+- **Conserver l’URL d’origine pour ces sites**, sous **Paramètres → Signets → Comportement**, garde l’adresse enregistrée pour ces domaines tant que **Enregistrer les URL résolues** est activé.
+- **Paramètres → À propos** affiche aussi **Smarter Budget** et **Smarter Agent**.
 - Partagez ou copiez la page ouverte directement depuis le menu du navigateur. L’accueil du navigateur affiche d’abord les signets épinglés, puis les plus consultés.
 - Fermez toutes les bulles ouvertes depuis le menu des bulles.
 

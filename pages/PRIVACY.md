@@ -83,7 +83,7 @@ Use **More Actions → Delete** on an eligible unlocked collection. The configur
 | **Collection + ALL bookmarks** | Delete the collection's bookmarks, including ones also used in other collections. |
 | **Move bookmarks to destination** | Choose a regular destination before removing the source collection. Check the destination path; the previous destination can be remembered. |
 
-Cancel if the choice/count is unexpected. A locked collection is protected from deletion. For empty folders, use **Collections → Tools → Delete empty collections** and review the candidates. For excessive memberships, use [Review bookmarks in multiple collections](BOOKMARKS.md#clean-up-collections-and-memberships); it removes selected memberships while retaining the saved pages, rather than merging folders.
+Cancel if the choice/count is unexpected. A locked collection is protected from deletion. For empty folders, use **Collections → Tools → Delete empty collections** and review the candidates. For excessive memberships, use [Review bookmarks in multiple collections](BOOKMARKS.md#clean-up-collections-and-memberships); it removes selected memberships while retaining the saved pages. To combine same-named folders in the folder you have open, use [Review duplicate collections](BOOKMARKS.md#clean-up-collections-and-memberships).
 
 ## Restore from Trash
 

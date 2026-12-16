@@ -117,7 +117,7 @@ Under **Bookmark Digest**, **Include sub-collections** includes eligible nested 
 
 In **Bookmarks → New Bookmark Details**, **Update existing bookmark** updates a matching saved bookmark when saving it again. This differs from duplicate handling during import. Under **Refresh Metadata Options**, **Download metadata** retrieves details; **Download principal image** depends on it and retrieves the page's main preview image. Both need network access.
 
-In **Settings → Bookmarks → Behavior**, **Save resolved URLs** stores a redirect's final destination during supported save/enrichment flows. **Remove tracking parameters** enables query cleanup. **Parameters to remove** offers:
+In **Settings → Bookmarks → Behavior**, **Save resolved URLs** stores a redirect's final destination during supported save/enrichment flows. **Keep original URL for these sites** opens **Excluded sites**. Enter a site domain, tap **Add**, then **Save**. A domain also covers its subdomains, so `example.com` includes `www.example.com`. Open a site's options and choose **Remove** to drop it from the list. While **Save resolved URLs** is on, pages from those sites keep the address you saved. URLs already stored stay as they are. Closing the sheet with unsaved changes asks you to discard them. **Remove tracking parameters** enables query cleanup. **Parameters to remove** offers:
 
 | Choice | Saved URL handling |
 | --- | --- |
@@ -228,6 +228,6 @@ Open **Settings → About** to find the app name and installed **Version**. Incl
 
 For feedback, describe the steps, expected result and actual result, and review the supplied device information before sending the email yourself. Avoid including private bookmark content or credentials in a report. If no app can open an email, store or web link, install or choose a suitable app for that destination.
 
-**Also from Smarter Technologist** opens **Smarter You**, **Smarter Events** or **Smarter Library** if installed, or their store pages. These links are separate apps, not bookmark settings.
+**Also from Smarter Technologist** opens **Smarter You**, **Smarter Events**, **Smarter Library**, **Smarter Budget**, or **Smarter Agent** if installed, or their store pages. These links are separate apps, not bookmark settings.
 
 For library recovery use [Data maintenance](DATA.md); for account synchronization use [Sync](SYNC.md); for model/provider controls use [AI setup](AI-SETUP.md).
