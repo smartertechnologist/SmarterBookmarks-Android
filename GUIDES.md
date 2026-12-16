@@ -35,7 +35,8 @@ Use the groups below for more detail after trying the beginner workflows.
 | What you want to do | Guide |
 | --- | --- |
 | Search with filters, FTS, page content, or a saved search | [Search and saved searches](pages/SEARCH.md) |
-| Edit saved fields, use templates/rules, change several items, or clean up a library | [Bookmarks and collections](pages/BOOKMARKS.md) |
+| Edit saved fields, use templates, change several items, or clean up a library | [Bookmarks and collections](pages/BOOKMARKS.md) |
+| File new bookmarks into a collection or add tags when you save them | [Bookmark rules](pages/BOOKMARK-RULES.md) |
 | Merge tags, manage aliases/groups, or review tag suggestions | [Tags and tag tools](pages/TAGS.md) |
 | Write, format, link, attach, or share notes | [Write and organize notes](pages/NOTES.md) |
 | Follow a larger-library workflow | [Advanced organization](pages/ADVANCED.md) |

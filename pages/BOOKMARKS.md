@@ -112,11 +112,7 @@ On the next New bookmark form, tap the saved template chip, then check the prefi
 
 ## Automate new saves with bookmark rules
 
-Open **Bookmarks → Organize → Bookmark rules → New rule**. Give it a name, choose a **Domain** or **Phrase** condition, enter the condition and select a destination collection and/or tags. For example, use domain `bbcgoodfood.com`, the collection **Recipes to try**, and tag `recipes`. A rule needs a valid condition and at least one action; the maximum is 20 rules.
-
-Use the editor's sample URL/title fields and **Preview** to check a matching BBC recipe and a nonmatching page before saving. A domain condition matches that host or its subdomains; a phrase rule searches the bookmark's URL, title and description. Rules organize locally created bookmarks after save/extraction, rather than retroactively reorganizing the whole library or acting on imported/synced entries.
-
-The list switch enables/disables a rule. Open it to edit and save its condition/actions, or use **Delete** in the editor and confirm. The toolbar's **History** shows recorded runs. If a new save is not organized as expected, check the switch, condition, eligible collection and History before changing other library data. A disabled rule retains its definition for later use.
+Bookmark rules file a new bookmark into a collection and add tags when you save it. The steps, match types, and history are in [Bookmark rules](BOOKMARK-RULES.md).
 
 ## Build and maintain collection paths
 

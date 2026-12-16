@@ -21,7 +21,7 @@ To review the recipe before saving:
 3. Check **Url** and **Title** in **New bookmark**. Choose a collection if desired, then tap **Create**, as in [Save your first bookmark](SAVE.md).
 4. Open **Bookmarks** and check the saved title/address. If there is no valid address, correct it in the draft rather than saving the surrounding message as a link.
 
-Direct saving uses the automatic default collection and URL-cleanup/dynamic-match preferences. For one URL, it can update an existing matching bookmark; it is not always a new record. After a direct save, check Bookmarks or the configured collection. The configured rules run for newly created items, and enabled metadata fetching/classification can continue afterward. AI classification needs its own [AI setup](AI.md); sharing a link does not itself require an AI key.
+Direct saving uses the automatic default collection and URL-cleanup/dynamic-match preferences. For one URL, it can update an existing matching bookmark; it is not always a new record. After a direct save, check Bookmarks or the configured collection. The configured [bookmark rules](BOOKMARK-RULES.md) run for newly created items, and enabled metadata fetching/classification can continue afterward. AI classification needs its own [AI setup](AI.md); sharing a link does not itself require an AI key.
 
 If a target is absent, check **Share intent options** and that the sending app shares compatible text/image content. Android and the sender determine which chooser entries appear. **Nothing to save** means no usable URL was parsed; paste the address manually using [Save](SAVE.md).
 

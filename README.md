@@ -19,7 +19,7 @@ These three guides follow the same recipe from saving to organizing. They work w
 | What you want to do | Guide |
 | --- | --- |
 | Read, listen, highlight, or browse saved pages | [Reading](pages/READING.md) · [Browser and tabs](pages/BROWSER.md) · [Bookmark Digest](pages/DIGEST.md) |
-| Edit, organize, and maintain a larger library | [Bookmarks and collections](pages/BOOKMARKS.md) · [Tags](pages/TAGS.md) · [Notes](pages/NOTES.md) |
+| Edit, organize, and maintain a larger library | [Bookmarks and collections](pages/BOOKMARKS.md) · [Bookmark rules](pages/BOOKMARK-RULES.md) · [Tags](pages/TAGS.md) · [Notes](pages/NOTES.md) |
 | Save from Android, share cards, or add home-screen entries | [Sharing and shortcuts](pages/SHARING.md) |
 | Find app areas and customize your home view | [Navigation](pages/NAVIGATION.md) · [Dashboard](pages/DASHBOARD.md) · [Settings](pages/SETTINGS.md) |
 | Return to a bookmark at a chosen time | [Reminders](pages/REMINDERS.md) (Pro) |
