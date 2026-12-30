@@ -20,6 +20,7 @@ Looking for a particular control or unfamiliar name? Use the [app function index
 | Return to a bookmark at a chosen time | [Reminders](pages/REMINDERS.md) (Pro) |
 | Collect new links from an RSS feed or Google Drive | [Sources](pages/SOURCES.md) |
 | Keep a backup or move bookmarks between apps | [Backup, export, and import](pages/BACKUP.md) |
+| Separate Personal, Work, and Study libraries | [Profiles](pages/PROFILES.md) (Pro for additional profiles) |
 | Use the same library across Android devices or Chrome | [Cloud and Browser Sync](pages/SYNC.md) |
 | Set up AI Search and ask Smartie about saved pages | [AI features](pages/AI.md) |
 | Organize several bookmarks and maintain a growing library | [Working with a larger library](pages/ADVANCED.md) |

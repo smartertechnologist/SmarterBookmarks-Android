@@ -1,5 +1,30 @@
 # Journal des modifications
 
+### Version 1.7.0 – 30 décembre 2026
+
+#### Profils
+
+- Créez des profils indépendants (par exemple Personnel, Travail, Études), chacun avec ses signets, collections, étiquettes, notes, sessions de navigation, synchronisation et sauvegardes. La version gratuite comprend Personnel. Pro permet de créer un nombre illimité de profils.
+- Choisissez le profil de destination lors de la création ou du partage d’un signet, sans changer le profil actif dans l’application.
+
+#### Tableau de bord
+
+- Ajoutez un aperçu web au tableau de bord et touchez-le pour ouvrir la page.
+
+#### Navigateur
+
+- Correction de l’indicateur de téléchargement bloqué et des barres du navigateur qui masquaient le bas de certaines pages.
+- Les liens compatibles « Ouvrir dans l’application » peuvent lancer une application installée.
+- Si le lien de téléchargement a expiré ou si l’accès est refusé, le navigateur vous invite à rouvrir la page pour obtenir un nouveau lien.
+
+#### Synchronisation
+
+- La synchronisation conserve les dates de création des signets existants. Désactiver la synchronisation cloud arrête ses tâches en arrière-plan.
+
+#### Apparence
+
+- La barre d’état correspond désormais à la barre d’outils principale en modes clair et sombre.
+
 ### Version 1.6.11 – 2 décembre 2026
 
 #### Sauvegardes

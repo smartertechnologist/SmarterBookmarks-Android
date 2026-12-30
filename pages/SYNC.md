@@ -1,5 +1,7 @@
 # Cloud sync and Browser Sync
 
+For connections across separate libraries, see [Profiles](PROFILES.md#sync-backups-and-expired-pro).
+
 [Documentation home](../README.md) · [Guide library](../GUIDES.md)
 
 Choose the connection for the devices you want to use:

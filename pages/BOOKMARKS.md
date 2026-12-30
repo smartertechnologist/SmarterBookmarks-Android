@@ -1,5 +1,7 @@
 # Bookmarks and collections
 
+To save a new bookmark to another library, see [Profiles](PROFILES.md#save-to-another-profile).
+
 [Documentation home](../README.md) · [User guide library](../GUIDES.md) · [Function index](../FEATURES.md)
 
 Start with [Save your first bookmark](SAVE.md) and [Organize with collections and tags](ORGANIZE.md) to save and organize a recipe. This guide explains more creation, editing, organization and list controls. Available actions depend on the screen, selected items and settings.

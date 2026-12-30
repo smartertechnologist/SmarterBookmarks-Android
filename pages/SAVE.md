@@ -1,5 +1,7 @@
 # Save your first bookmark
 
+For a separate Work or Study library, see [Profiles](PROFILES.md). Additional profiles require Pro.
+
 Save a page so you can find and open it again from **Bookmarks**. You can do this without an account, Pro, or AI setup.
 
 Try saving a recipe to cook later: **Tomato and chickpea curry** from BBC Good Food.

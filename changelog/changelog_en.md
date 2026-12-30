@@ -1,5 +1,30 @@
 # Changelog
 
+### Version 1.7.0 – December 30, 2026
+
+#### Profiles
+
+- Create independent profiles (e.g., Personal, Work, Study), each with its own bookmarks, collections, tags, notes, browser sessions, sync, and backups. Free includes Personal; Pro unlocks unlimited profiles.
+- Choose which profile to save to when creating or sharing a bookmark, without switching the app.
+
+#### Dashboard
+
+- Add a web preview to your Dashboard and tap it to open the page.
+
+#### Browser
+
+- Fixed stuck download progress and browser bars that covered the bottom of some pages.
+- Supported Open app links can launch an installed app.
+- When a download link has expired or access is denied, the browser tells you to reopen the page for a fresh link.
+
+#### Sync
+
+- Sync keeps existing bookmark creation dates. Turning off Cloud Sync stops its background work.
+
+#### Appearance
+
+- The status bar now matches the main toolbar in light and dark mode.
+
 ### Version 1.6.11 – December 2, 2026
 
 #### Backups

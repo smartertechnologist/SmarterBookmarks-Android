@@ -44,6 +44,8 @@ App **Pro** and an AI provider's API account are separate. Pro requirements belo
 
 ## Navigation and entry points
 
+Manage separate libraries, switch profiles, and choose a save destination in the [Profiles guide](pages/PROFILES.md). Personal is free. Additional profiles require Pro.
+
 | Function | What it does and where | Requirements | Guide |
 | --- | --- | --- | --- |
 | Open an app area | Main navigation opens Dashboard, Collections, Bookmarks, Notes, Tags or Sources using the enabled, ordered tabs. | Availability and order depend on navigation preferences. See Dashboard for widget choices. | [Read guide](pages/NAVIGATION.md#move-between-areas) |
