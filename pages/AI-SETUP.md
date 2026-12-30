@@ -187,11 +187,17 @@ For existing bookmarks, turn on **Enable reclassification of bookmarks** only wh
 
 | Mode | Effect |
 | --- | --- |
-| **Keep existing collections and tags unchanged while categorizing uncategorized bookmarks** | Preserves existing assignments while categorizing uncategorized bookmarks |
+| **Keep existing collections and tags unchanged while categorizing uncategorized bookmarks** | Adds a collection only if none is assigned, and adds tags only if none are assigned. These checks are independent. |
 | **Replace existing collections and tags with new ones** | Replaces the old assignments with the new classification |
 | **Append new collections and tags alongside existing ones** | Adds the new assignments alongside those already present |
 
-Turning on indexing does not apply these modes or reclassify the whole library. The switch is used when an existing bookmark's **Refresh metadata** action processes it. Turn on the desired automatic categorization/tagging options too, choose the mode, then refresh one bookmark and inspect its assignments before processing more. Replace removes the previous collection or tag assignments only when a new corresponding result is available. This is separate from an index rebuild.
+Turning on indexing does not apply these modes or reclassify the whole library. Reclassification is off by default. Once enabled, it can apply during metadata refresh for existing or imported bookmarks, including a background refresh. Turn on the desired automatic categorization or tagging options, choose the mode, then try a manual refresh on one bookmark first. Replace removes previous collection or tag assignments only when new results for those assignments are available.
+
+### Review and undo classification changes
+
+Open **Settings → AI features → AI classification → Classification history**. Open a run to review the collections and tags added or removed, then use **Undo changes** and confirm. In a multi-bookmark run, use the undo icon next to an eligible bookmark to undo only that bookmark's changes.
+
+Undo keeps later edits and skips deleted or unavailable items. It reverses eligible recorded assignments, not all AI actions or edits made before history was available. Clearing history removes the ability to undo those changes without changing the bookmarks.
 
 ## Choose summary style and format
 

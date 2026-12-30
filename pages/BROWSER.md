@@ -107,6 +107,8 @@ Website upload buttons use Android's file picker. Website download links go to A
 
 Use **Choose how to open** for the current page, a long-pressed link, or a History entry. Available apps determine the destinations. A bookmark-specific opening choice applies only while the current address still matches that bookmark.
 
+A website's **Open app** button is separate from this menu. If that button does not hand off from the in-app browser, use **Choose how to open** to open the page externally and select the destination available on your device.
+
 **Settings → Bookmarks** controls the normal bookmark opening method and per-domain rules. Use a domain rule when all links from one site should open in a particular app or browser; use the one-time chooser for a single opening. See [bookmark opening settings](SETTINGS.md#choose-how-bookmarks-open).
 
 **Settings → Behavior → Default in-app browser** selects **Custom WebView** or **Chrome Custom Tab**. A Custom Tab uses an installed compatible browser, exposes Android sharing, and adds an update action for dynamic bookmarks. With no supported browser it falls back to Custom WebView.

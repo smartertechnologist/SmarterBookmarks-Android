@@ -113,6 +113,8 @@ With an on-device classification model, **On-device method** offers keyword-base
 
 Indexing does not itself assign collections or tags. Existing bookmarks are not all reclassified just because AI Search is ready. **Enable reclassification of bookmarks** and **Reclassification mode** are separate options for processing existing bookmarks; review those settings before applying them to an established library.
 
+When reclassification is enabled, a background metadata refresh can change assignments. [Classification history](AI-SETUP.md#review-and-undo-classification-changes) lets you review and undo eligible recorded changes.
+
 After saving a new page, review any assigned collection and tags. You can correct them with the same [collection and tag controls](ORGANIZE.md) used for manual organization.
 
 ## Summaries and Digest

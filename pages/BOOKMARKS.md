@@ -223,6 +223,8 @@ Bookmark field options include the source icon, image/favicon, collections, desc
 
 **Show popup menu** changes whether the row's three-dot menu is visible. Restore it in View options when you need row actions. **Refresh**, or pull-to-refresh, reloads the list; it does not mean “download page metadata.” Use the metadata action for that.
 
+To find unfiled bookmarks, open **Bookmarks → Search**, swipe left across the row of filters, and choose **Not in collection**. **Untagged** filters by tags instead. To see collection names on bookmark rows, turn on **Collections** under the Bookmarks tab's **View options**.
+
 ### Navigate pages and change page size
 
 Use the footer's first/previous/next/last controls, or enter a page number where offered, to move through a paged list. Check page information before assuming an item is missing. The page-info control adjusts page size; a custom size requires Pro. Standard versus progressive loading follows the app's loading settings, so a progressively loaded list may continue as you scroll rather than show the same footer. Clear search/filter and refresh if you intended to inspect the full eligible list.

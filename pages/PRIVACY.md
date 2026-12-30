@@ -72,6 +72,8 @@ Open its **More Actions → Delete everywhere**, read the confirmation if offere
 
 For bulk deletion, check the selection count, current query and type before confirming. App preferences control confirmation and Undo. If an **Undo** action appears after an unintended change, use it while available. A dismissed or expired Undo notice is not a guaranteed long-term recovery path.
 
+For automatic changes to a bookmark's collection or tags, use [Classification history](AI-SETUP.md#review-and-undo-classification-changes), which is separate from deletion Undo and Trash.
+
 ## Delete a collection and choose bookmark handling
 
 Use **More Actions → Delete** on an eligible unlocked collection. The configured collection-deletion behavior may use a saved choice or ask each time. When choices appear, inspect the bookmark counts and select deliberately:

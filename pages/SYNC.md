@@ -63,6 +63,8 @@ While a run is active, **Cancel** requests its stop. If background updates pause
 
 ## Sync with the Chrome extension
 
+Browser Sync is supported on desktop Google Chrome only. Installing the extension in Brave, Vivaldi or another Chromium browser does not make its Google sign-in supported.
+
 1. Install [Smarter Bookmarks - Browser Sync from the Chrome Web Store](https://chromewebstore.google.com/detail/smarter-bookmarks-browser/lgipeegdmmacbnojdhooeficfnfmkpof) and sign in to it with the Google account you want to use for syncing.
 2. On Android, open **Settings → Browser Sync**.
 3. Tap **Google Account** to connect Google Drive, then turn on **Sync with browser**.
