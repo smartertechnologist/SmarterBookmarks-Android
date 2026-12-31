@@ -23,6 +23,8 @@
 
 #### Appearance
 
+- Bottom navigation floats above the system bar and becomes compact when scrolling down. Scroll up to expand it. This also works in Tag With Items.
+- Refined action buttons, selection toolbars, thumbnail corners and empty states.
 - The status bar now matches the main toolbar in light and dark mode.
 
 ### Version 1.6.11 – December 2, 2026
