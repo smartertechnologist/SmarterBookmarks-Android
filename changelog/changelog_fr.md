@@ -23,8 +23,7 @@
 
 #### Apparence
 
-- La navigation inférieure flotte au-dessus de la barre système et se réduit en défilant vers le bas. Remontez pour l’agrandir. Ce comportement fonctionne aussi dans les éléments d’une étiquette.
-- Boutons d’action, barres de sélection, miniatures et écrans vides améliorés.
+- La barre du bas rétrécit en descendant et grandit en remontant. Les boutons et les écrans de sélection ont un nouveau look.
 - La barre d’état correspond désormais à la barre d’outils principale en modes clair et sombre.
 
 ### Version 1.6.11 – 2 décembre 2026
