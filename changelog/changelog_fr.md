@@ -25,6 +25,8 @@
 
 - La barre du bas rétrécit en descendant et grandit en remontant. Les boutons et les écrans de sélection ont un nouveau look.
 - La barre d’état correspond désormais à la barre d’outils principale en modes clair et sombre.
+- Les listes de signets, collections, notes et étiquettes utilisent une typographie plus cohérente. Les titres des signets restent en caractères normaux par défaut, avec l’option Titres en gras toujours disponible.
+- Un contour discret permet de mieux distinguer les notes.
 
 ### Version 1.6.11 – 2 décembre 2026
 

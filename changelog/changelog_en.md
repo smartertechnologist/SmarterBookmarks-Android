@@ -25,6 +25,8 @@
 
 - The bottom bar shrinks as you scroll down and grows as you scroll up. Buttons and selection screens have a new look.
 - The status bar now matches the main toolbar in light and dark mode.
+- Bookmark, collection, note and tag lists use more consistent text. Bookmark titles stay regular by default, with Bold Titles still available.
+- Notes have a subtle outline to make them easier to distinguish.
 
 ### Version 1.6.11 – December 2, 2026
 
