@@ -1,5 +1,23 @@
 # Journal des modifications
 
+### Version 1.7.1 – 1er janvier 2027
+
+#### Signets et collections
+
+- Triez les signets par **ordre des collections**, y compris les collections imbriquées. Choisissez **Largeur d’abord** ou **Profondeur d’abord**.
+- Déplacez ensemble plusieurs signets ou collections sélectionnés en tri personnalisé. L’aperçu montre les éléments sélectionnés en déplacement.
+- Dans l’onglet **Signets**, accédez directement à **Trier par** et **Grouper par** depuis le menu. Le tri apparaît près de la recherche si la place le permet.
+
+#### Menus
+
+- Les sous-menus s’ouvrent sur place. Touchez leur en-tête pour revenir au menu précédent.
+
+#### Corrections
+
+- Correction de l’ordre des collections imbriquées et intelligentes.
+- Amélioration du sélecteur d’images des signets.
+- Correction du texte grec lors de l’importation de signets HTML.
+
 ### Version 1.7.0 – 30 décembre 2026
 
 #### Profils

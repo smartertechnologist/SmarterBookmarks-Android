@@ -1,5 +1,23 @@
 # Changelog
 
+### Version 1.7.1 – January 1, 2027
+
+#### Bookmarks and collections
+
+- Sort bookmarks by **Collection order**, including nested collections. Choose **Breadth first** or **Depth first**.
+- Drag multiple selected bookmarks or collections together in Custom sort. The drag preview shows the selected items moving together.
+- On the **Bookmarks** tab, open **Sort by** and **Group by** directly from the menu. Sort appears beside Search when space allows.
+
+#### Menus
+
+- Submenus open in place. Tap the submenu heading to return to the previous menu.
+
+#### Fixes
+
+- Fixed ordering for nested and smart collections.
+- Improved the bookmark image picker.
+- Fixed Greek text in HTML bookmark imports.
+
 ### Version 1.7.0 – December 30, 2026
 
 #### Profiles
